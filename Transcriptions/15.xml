@@ -140,9 +140,7 @@
                 </p>
                 <p>&nbsp; </p>
             </div>
-        </front>
-        <body>
-            <div type="Inhalt">
+			<div type="Inhalt">
                 <p>Art. I Bethlen verzichtet darauf, den Titel des ungarischen Königs zu führen.
                     Verzicht auf Administrieren im Königreich Ungarn. <lb/>Art. II Bethlen
                     verzichtet auf Feindseligkeiten gegen die Habsburger und auf eine Unterstützung
@@ -175,9 +173,9 @@
                     <lb/>
                 </p>
             </div>
+        </front>
+        <body>
             <div type="Transliteration">
-
-
                 <p>
                     <pb facs="#FacsPnr1"/>Nos Gabriel <lb/>Dei Gratia <lb/>Sacri Romani Imperij et
                     Transylva- <lb/>niæ Princeps, partium Regni Hunga- <lb/>riæ Dominus Siculorum
